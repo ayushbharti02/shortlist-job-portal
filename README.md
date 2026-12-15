@@ -83,3 +83,7 @@ client/src
 - Scanned (image only) PDFs have no readable text and will score low.
 - No email verification or password reset yet. No email notifications on status changes.
 - Possible additions: company pages, job alerts, recruiter notes on applicants, tests with Vitest and Supertest.
+
+## Live Links
+- **Live App:** [shortlist-jobportal.vercel.app](https://shortlist-jobportal.vercel.app)
+- **Backend API (Health Check):** [shortlist-job-portal.onrender.com/api/health](https://shortlist-job-portal.onrender.com/api/health)
